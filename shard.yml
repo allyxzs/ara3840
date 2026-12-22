@@ -1,0 +1,10 @@
+name: ara3840
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Focus Order Audit — accessibility evaluator for keyboard & shortcuts with a local checklist and exportable report (ARA 3840, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3840:
+    main: src/main.cr
