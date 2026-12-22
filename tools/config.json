@@ -1,0 +1,33 @@
+{
+ "n": 3840,
+ "name": "Focus Order Audit",
+ "function": "accessibility evaluator for keyboard & shortcuts with a local checklist and exportable report",
+ "palette": "#22d3ee",
+ "layout": "rail",
+ "port": 38400,
+ "defaults": [
+  36.0,
+  22.0,
+  3.0,
+  23.0
+ ],
+ "result": [
+  61.11,
+  14.0,
+  322.0,
+  21.43
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"46\" r=\"26\" fill=\"#22d3ee\"/><circle cx=\"80\" cy=\"58\" r=\"20\" fill=\"#22d3ee\" opacity=\".65\"/><path d=\"M44 68 V106 M80 74 V106 M14 106 H106\" stroke=\"#22d3ee\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
